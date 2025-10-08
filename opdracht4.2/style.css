@@ -1,0 +1,73 @@
+body
+{
+    overflow-x: hidden;
+}
+header
+{
+    height: 50vh;
+    width: 100vw;
+    background: url(games.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+h1
+{
+    color: blue;
+    font-size: 24px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+#h1head
+{
+    color: rgb(255, 255, 255);
+    text-align: center;
+    height: 50vh;
+}
+
+h2
+{
+    font-size: 20px;
+    font-weight: bold;
+    color: #0000ff;
+}
+
+h3
+{
+    color: teal;
+    font-size: 16px;
+    font-weight: bold;
+}
+p
+{
+    color: #000000;
+}
+#p1
+{
+    font-weight: bold;
+}
+
+a
+{
+    color: #8A2BE2;
+    text-decoration: none;
+}
+
+img
+{
+    width: 50vw;
+}
+
+article
+{
+    background-color: rgba(0, 255, 255, 0.186);
+    border-radius: 20px;
+    border: solid black 2px;
+    border-left: solid black 5px;
+    margin-top: 50px;
+}
+section
+{
+    margin-top: 100px;
+}
